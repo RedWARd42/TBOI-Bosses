@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Dingle",
+    "description": "He is the boss version of the Dips",
+    "image": "https://bindingofisaacrebirth.wiki.gg/images/Boss_Dingle_portrait.png?d50422",
+    "slug": "dingle"
+  },
+  {
+    "name": "Gemini",
+    "description": "The large twin is called Contusion and the small twin is called Suture",
+    "image": "https://bindingofisaacrebirth.wiki.gg/images/Boss_Gemini_portrait.png?861ca5",
+    "slug": "gemini"
+  },
+  {
+    "name": "Larry Jr.",
+    "description": "He has 22 HP per segment",
+    "image": "https://bindingofisaacrebirth.wiki.gg/images/Boss_Larry_Jr._portrait.png?b69e14",
+    "slug": "larry-jr"
+  },
+  {
+    "name": "Monstro",
+    "description": "He is the boss version of the Ministros",
+    "image": "https://bindingofisaacrebirth.wiki.gg/images/Boss_Monstro_portrait.png?5f466d",
+    "slug": "monstro"
+  },
+  {
+    "name": "Headless Horseman",
+    "description": "Headless Horseman is a Harbinger that can appear in all environments",
+    "image": "https://bindingofisaacrebirth.wiki.gg/images/Boss_Headless_Horseman_portrait.png?94900a",
+    "slug": "headless-horseman"
+  }
+]
