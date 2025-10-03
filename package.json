@@ -1,9 +1,13 @@
 {
   "dependencies": {
+    "dotenv": "^17.2.3",
     "express": "^5.1.0",
-    "nodemon": "^3.1.10"
+    "nodemon": "^3.1.10",
+    "pg": "^8.16.3"
   },
+  "type": "module",
   "scripts": {
-    "dev": "nodemon server/server.js --watch server --watch public --ext js,json,html,css"
+    "start": "node ./server/server.js",
+    "reset": "node ./server/config/reset.js"
   }
 }
